@@ -1,0 +1,14 @@
+﻿{
+  "name": "2048-pulse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "2048 Pulse - neon take on the classic 2048 puzzle, shipped as a single HTML file",
+  "scripts": {
+    "start": "python -m http.server 8123",
+    "test": "node tests/core.test.js",
+    "test:e2e": "node tests/e2e.test.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.56.0"
+  }
+}
