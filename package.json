@@ -2,7 +2,7 @@
   "name": "2048-pulse",
   "version": "1.0.0",
   "private": true,
-  "description": "2048 Pulse - neon take on the classic 2048 puzzle, shipped as a single HTML file",
+  "description": "2048 Pulse - neon take on the classic 2048 puzzle: 4x4/5x5/6x6 modes with a global leaderboard, shipped as a single HTML file",
   "scripts": {
     "start": "python -m http.server 8123",
     "test": "node tests/core.test.js",
